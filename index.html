@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Options Analytics Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+
+</head>
+
+<body class="dark-theme">
+
+<div id="topbar">
+
+<select id="indexSelector">
+<option value="NIFTY">NIFTY</option>
+<option value="BANKNIFTY">BANKNIFTY</option>
+<option value="SENSEX">SENSEX</option>
+</select>
+
+<button id="themeToggle">Toggle Theme</button>
+
+</div>
+
+<div id="chart1"></div>
+
+<script src="js/api.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/app.js"></script>
+<script src="js/theme.js"></script>
+
+</body>
+
+</html>
